@@ -1,0 +1,32 @@
+{
+  "name": "cli-progress-tracker",
+  "version": "1.0.0",
+  "description": "Track long-running operations with progress bars, time estimates, and step breakdown",
+  "main": "dist/index.js",
+  "bin": {
+    "progress": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "cli",
+    "progress",
+    "tracker",
+    "terminal"
+  ],
+  "author": "PLAYALEGION",
+  "license": "MIT",
+  "dependencies": {
+    "cli-progress": "^3.12.0",
+    "commander": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.5",
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
